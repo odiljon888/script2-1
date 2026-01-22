@@ -1,0 +1,98 @@
+body{
+    background-color: #C4B5A5;
+    color: #000000;
+    transition: 0.3s;
+}
+
+body.dark{
+    background-color: #121212;
+    color: #ffffff;
+}
+
+.header{
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+    width: 1200px;
+    padding: 20px 0;
+}
+
+.logo p{
+    font-size: 29px;
+}
+
+.head-info{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.head-infoo{
+    display: flex;
+    gap: 55px;
+}
+
+.oq-fon{
+    width: 131px;
+    height: 41px;
+    background: #FB982F;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: black;
+}
+
+.qora-fon{
+    width: 131px;
+    height: 41px;
+    background: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: white;
+}
+
+.head-messeg{
+    display: flex;
+    margin-top: 100px;
+    justify-content: space-between;
+}
+
+.lorem{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.lorem h2{
+    font-size: 36px;
+    width: 380px;
+    height: 112px;
+}
+
+.lorem p{
+    font-size: 16px;
+    width: 350px;
+    height: 101px;
+}
+
+.lorem a{
+    width: 195px;
+    height: 53px;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #FA8305;
+    text-decoration: none;
+    color: black;
+}
+
+.robot img{
+    width: 739px;
+    height: 432px;
+}
